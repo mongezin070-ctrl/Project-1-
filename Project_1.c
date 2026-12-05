@@ -19,13 +19,15 @@ int main(void)
     double average;
     do
     {
-
+        //menu selection
         selection = showMenu();
         switch(selection)
         {
         case 1:
             do
             {
+                //input marks
+                
                 printf("How many marks do you want to enter between 1-50? \n");
                 scanf("%d", &number);
                 if( number < 1 || number > 50 )
@@ -116,10 +118,12 @@ int main(void)
             system("cls");
             break;
 
+            //Exit program
         case 6:
             printf("Ending program. \n");
             break;
-
+            
+//Invalid value selection correction
         default:
             printf("Please enter a number between 1-6. \n");
             system("pause");
@@ -134,6 +138,9 @@ int main(void)
 }
 
 //end of main function
+
+//show marks entered
+
 void displayMarks(const int marks[], int size)
 {
     int i;
@@ -144,6 +151,9 @@ void displayMarks(const int marks[], int size)
     }
 
 }
+
+//calculating the average perfomance
+
 double calculateAverage(const int marks[], int size)
 {
     int i;
@@ -157,6 +167,9 @@ double calculateAverage(const int marks[], int size)
     return average;
 
 }
+
+//finding the highest mark
+
 int findHighest(const int marks[], int size)
 {
     int i;
@@ -171,6 +184,9 @@ int findHighest(const int marks[], int size)
     return highest;
 
 }
+
+//finding the lowest mark
+
 int findLowest(const int marks[], int size)
 {
     int i;
@@ -183,8 +199,10 @@ int findLowest(const int marks[], int size)
         }
     }
     return lowest;
-
 }
+
+//count the number of pass marks
+
 int countPasses(const int marks[], int size, int passMark)
 {
     int i;
@@ -198,8 +216,10 @@ int countPasses(const int marks[], int size, int passMark)
     }
     return count;
 
-
 }
+
+// Menu options
+
 int showMenu()
 {
     int option;
