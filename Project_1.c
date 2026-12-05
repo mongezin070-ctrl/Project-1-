@@ -36,7 +36,6 @@ int main(void)
                 }
                 else
                 {
-
                     for( i = 0; i < number; i++)
                     {
                         do
@@ -149,7 +148,6 @@ void displayMarks(const int marks[], int size)
     {
         printf("%d \n", marks[i]);
     }
-
 }
 
 //calculating the average perfomance
@@ -165,7 +163,6 @@ double calculateAverage(const int marks[], int size)
     }
     average = sum / size;
     return average;
-
 }
 
 //finding the highest mark
@@ -182,7 +179,6 @@ int findHighest(const int marks[], int size)
         }
     }
     return highest;
-
 }
 
 //finding the lowest mark
@@ -215,7 +211,6 @@ int countPasses(const int marks[], int size, int passMark)
         }
     }
     return count;
-
 }
 
 // Menu options
