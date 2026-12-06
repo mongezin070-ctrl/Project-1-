@@ -7,7 +7,7 @@ double calculateAverage(const int marks[], int size);
 int findHighest(const int marks[], int size);
 int findLowest(const int marks[], int size);
 int countPasses(const int marks[], int size, int passMark);
-int showMenu();
+int showMenu(void);
 
 //Main function
 
@@ -223,7 +223,7 @@ int countPasses(const int marks[], int size, int passMark)
 
 // Menu options
 
-int showMenu()
+int showMenu(void)
 {
     int option = 0;
     int c;
