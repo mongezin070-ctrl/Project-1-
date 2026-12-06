@@ -32,7 +32,7 @@ int main(void)
                 if( scanf("%d", &number)!= 1)
                 {
                    while( (g = getchar() ) != '\n' && g != EOF);
-                   option = 0;
+                   number = 0;
                 }
                 if( number < 1 || number > 50 )
                 {
@@ -48,7 +48,7 @@ int main(void)
                             if( scanf("%d", &arr1[i])!= 1)
                             {
                                while( (g = getchar() ) != '\n' && g != EOF);
-                               option = 0;
+                               arr1[i] = 101;
                             }
                             if( arr1[i] < 0 || arr1[i] > 100)
                             {
