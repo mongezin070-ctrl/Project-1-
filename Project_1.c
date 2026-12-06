@@ -13,7 +13,7 @@ int showMenu();
 
 int main(void)
 {
-    int selection, i, high, low, pass, fail;
+    int selection, i, high, low, pass, fail, g;
     int number = 0;
     int arr1[50];
     double average;
@@ -29,7 +29,11 @@ int main(void)
                 //input marks
                 
                 printf("How many marks do you want to enter between 1-50? \n");
-                scanf("%d", &number);
+                if( scanf("%d", &number)!= 1)
+                {
+                   while( (g = getchar() ) != '\n' && g != EOF);
+                   option = 0;
+                }
                 if( number < 1 || number > 50 )
                 {
                     printf("Invalid number! Please enter a number between 1-50. \n");
@@ -41,7 +45,11 @@ int main(void)
                         do
                         {
                             printf("Enter mark %d: \n", i + 1);
-                            scanf("%d", &arr1[i]);
+                            if( scanf("%d", &arr1[i])!= 1)
+                            {
+                               while( (g = getchar() ) != '\n' && g != EOF);
+                               option = 0;
+                            }
                             if( arr1[i] < 0 || arr1[i] > 100)
                             {
                                 printf("Invalid mark, enter a mark between 0-100. \n");
