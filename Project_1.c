@@ -228,6 +228,13 @@ int showMenu()
     printf("5. Count passes and failures. \n");
     printf("6. Exit \n");
     printf("Select an option: \n");
-    scanf("%d", &option);
+    
+    //No invalid values/characters
+    
+    if( scanf("%d", &option)!= 1)
+    {
+        while( (c = getchar() ) != '\n' && c != EOF);
+        option = 0;
+    }
     return option;
 }
