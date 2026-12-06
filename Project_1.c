@@ -217,7 +217,7 @@ int countPasses(const int marks[], int size, int passMark)
 
 int showMenu()
 {
-    int option;
+    int option, c;
     printf("=============================== \n");
     printf("     Student Marks Analyser \n");
     printf("=============================== \n");
